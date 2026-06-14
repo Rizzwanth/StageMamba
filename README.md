@@ -200,37 +200,3 @@ StageMamba/
 └── README.md
 ```
 
----
-
-## Citation
-
-If you use this code, please cite:
-
-```bibtex
-@inproceedings{srikanth2025stagemamba,
-  title     = {StageMamba: Stage-Aware Multi-Level Feature Fusion with Mamba Blocks for Multi-Class Eye Disease Diagnosis},
-  author    = {Panigrahi Srikanth and Harsh Agarwal},
-  booktitle = {Proceedings of the 17th International Conference on Intelligent Human-Computer Interaction (IHCI 2025)},
-  series    = {Lecture Notes in Computer Science},
-  publisher = {Springer},
-  year      = {2025},
-  month     = {November},
-  address   = {Jaipur, India}
-}
-```
-
----
-
-## Authors
-
-- **Panigrahi Srikanth** — Assistant Professor, Department of AIML, CBIT Hyderabad
-- **Harsh Agarwal** — Department of AIML, CBIT Hyderabad (160123748040)
-
-Department of Artificial Intelligence and Machine Learning,  
-Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad, India
-
----
-
-## License
-
-This project is released under the MIT License.
