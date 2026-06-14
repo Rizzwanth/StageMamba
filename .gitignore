@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# PyTorch checkpoints & weights (large files)
+*.pth
+*.pt
+*.ckpt
+
+# Results / outputs
+results/
+*.csv
+*.png
+*.jpg
+*.jpeg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Dataset
+data/
+datasets/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Kaggle
+*.zip
+
+# macOS
+.DS_Store
+
+# Misc
+*.log
+tmp/
+temp/

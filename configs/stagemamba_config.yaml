@@ -1,0 +1,31 @@
+# configs/stagemamba_config.yaml
+# Configuration for training the full StageMamba model
+
+data:
+  data_dir: "/kaggle/input/augmented/Augmented Dataset"
+  img_size: 380          # paper uses 380x380 for StageMamba
+  batch_size: 16
+  val_split: 0.15
+  num_workers: 4
+  use_weighted_sampler: true   # handle class imbalance
+
+training:
+  epochs: 30
+  lr: 1.0e-4
+  optimizer: "adam"
+  use_scheduler: true    # cosine annealing
+  use_amp: true
+  resume: true
+
+model:
+  num_classes: 10
+  mid_channels: 64
+  out_channels: 256
+  d_state: 16
+  num_mamba: 2
+  mamba_expand: 2
+  dropout: 0.3
+  pretrained: true
+
+save:
+  save_dir: "./results/stagemamba"

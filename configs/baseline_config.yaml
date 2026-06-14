@@ -1,0 +1,33 @@
+# configs/baseline_config.yaml
+# Configuration for training baseline CNN models
+
+data:
+  data_dir: "/kaggle/input/augmented/Augmented Dataset"
+  img_size: 224
+  batch_size: 32
+  val_split: 0.2
+  num_workers: 4
+  use_weighted_sampler: false
+
+training:
+  epochs: 10
+  lr: 1.0e-4
+  optimizer: "adam"
+  use_scheduler: false
+  use_amp: true
+  resume: true
+
+save:
+  save_dir: "./results/baselines"
+
+models:
+  - "inception_v3"
+  - "efficientnet_b4"
+  - "densenet121"
+  - "mobilenetv2_100"
+  - "resnet50"
+  - "vit_base_patch16_224"
+  - "vgg19"
+  - "resnet34"
+  - "swin_base_patch4_window7_224"
+  - "convnext_tiny"
